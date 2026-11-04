@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\bin\Debug\net10.0\3ArrayExercicio.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\bin\Debug\net10.0\3ArrayExercicio.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\bin\Debug\net10.0\3ArrayExercicio.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\bin\Debug\net10.0\3ArrayExercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\bin\Debug\net10.0\3ArrayExercicio.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\refint\3ArrayExercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayExercicio.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\ref\3ArrayExercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\3ArrayExercicio\obj\Debug\net10.0\3ArrayEx.FE639592.Up2Date

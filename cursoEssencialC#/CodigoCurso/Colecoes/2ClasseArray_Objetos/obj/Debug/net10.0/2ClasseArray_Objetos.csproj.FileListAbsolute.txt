@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\bin\Debug\net10.0\2ClasseArray_Objetos.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\bin\Debug\net10.0\2ClasseArray_Objetos.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\bin\Debug\net10.0\2ClasseArray_Objetos.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\bin\Debug\net10.0\2ClasseArray_Objetos.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\bin\Debug\net10.0\2ClasseArray_Objetos.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\refint\2ClasseArray_Objetos.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseArray_Objetos.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\ref\2ClasseArray_Objetos.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\2ClasseArray_Objetos\obj\Debug\net10.0\2ClasseA.2FF782E2.Up2Date

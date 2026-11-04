@@ -1,0 +1,47 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\FluxoDePrograma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F07D4319-F613-4D46-971E-9D3410E8FAA2}|3WhileFor\\3WhileFor.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\c#basicolinkdin\\fluxodeprograma\\3whilefor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07D4319-F613-4D46-971E-9D3410E8FAA2}|3WhileFor\\3WhileFor.csproj|solutionrelative:3whilefor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\FluxoDePrograma\\3WhileFor\\Program.cs",
+              "RelativeDocumentMoniker": "3WhileFor\\Program.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\FluxoDePrograma\\3WhileFor\\Program.cs*",
+              "RelativeToolTip": "3WhileFor\\Program.cs*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T18:04:40.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 19,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

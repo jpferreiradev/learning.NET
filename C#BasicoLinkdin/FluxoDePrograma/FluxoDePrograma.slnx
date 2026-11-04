@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="2Switch/2Switch.csproj" />
+  <Project Path="3WhileFor/3WhileFor.csproj" />
+  <Project Path="FluxoDePrograma/1EstruturaIf.csproj" />
+</Solution>

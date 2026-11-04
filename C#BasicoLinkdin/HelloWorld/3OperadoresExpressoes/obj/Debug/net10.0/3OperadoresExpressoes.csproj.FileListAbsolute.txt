@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\bin\Debug\net10.0\3OperadoresExpressoes.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\bin\Debug\net10.0\3OperadoresExpressoes.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\bin\Debug\net10.0\3OperadoresExpressoes.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\bin\Debug\net10.0\3OperadoresExpressoes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\bin\Debug\net10.0\3OperadoresExpressoes.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\refint\3OperadoresExpressoes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3OperadoresExpressoes.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\ref\3OperadoresExpressoes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\HelloWorld\3OperadoresExpressoes\obj\Debug\net10.0\3Operado.F61E4F4B.Up2Date

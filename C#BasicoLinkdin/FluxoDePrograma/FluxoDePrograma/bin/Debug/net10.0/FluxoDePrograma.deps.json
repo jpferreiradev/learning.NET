@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FluxoDePrograma/1.0.0": {
+        "runtime": {
+          "FluxoDePrograma.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FluxoDePrograma/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\bin\Debug\net10.0\Atividade.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\bin\Debug\net10.0\Atividade.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\bin\Debug\net10.0\Atividade.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\bin\Debug\net10.0\Atividade.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\bin\Debug\net10.0\Atividade.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\refint\Atividade.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\ref\Atividade.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\Atividade\Atividade\obj\Debug\net10.0\Atividade.csproj.Up2Date

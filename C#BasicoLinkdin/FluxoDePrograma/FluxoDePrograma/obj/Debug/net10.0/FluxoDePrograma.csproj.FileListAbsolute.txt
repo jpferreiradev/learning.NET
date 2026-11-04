@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\bin\Debug\net10.0\FluxoDePrograma.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\bin\Debug\net10.0\FluxoDePrograma.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\bin\Debug\net10.0\FluxoDePrograma.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\bin\Debug\net10.0\FluxoDePrograma.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\bin\Debug\net10.0\FluxoDePrograma.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\refint\FluxoDePrograma.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDePrograma.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\ref\FluxoDePrograma.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\FluxoDePrograma\obj\Debug\net10.0\FluxoDeP.9A9F99D0.Up2Date

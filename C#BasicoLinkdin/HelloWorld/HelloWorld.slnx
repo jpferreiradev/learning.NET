@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="2Tipos/2TiposDeDados.csproj" />
+  <Project Path="3OperadoresExpressoes/3OperadoresExpressoes.csproj" />
+  <Project Path="4String/4String.csproj" />
+  <Project Path="HelloWorld/1HelloWorld.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\bin\Debug\net10.0\1Arrays.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\bin\Debug\net10.0\1Arrays.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\bin\Debug\net10.0\1Arrays.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\bin\Debug\net10.0\1Arrays.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\bin\Debug\net10.0\1Arrays.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\refint\1Arrays.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\ref\1Arrays.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\1Arrays\obj\Debug\net10.0\1Arrays.csproj.Up2Date

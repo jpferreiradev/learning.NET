@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\bin\Debug\net10.0\5ArraysBidimensionais.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\bin\Debug\net10.0\5ArraysBidimensionais.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\bin\Debug\net10.0\5ArraysBidimensionais.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\bin\Debug\net10.0\5ArraysBidimensionais.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\bin\Debug\net10.0\5ArraysBidimensionais.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\refint\5ArraysBidimensionais.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysBidimensionais.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\ref\5ArraysBidimensionais.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\5ArraysBidimensionais\obj\Debug\net10.0\5ArraysB.97F15A81.Up2Date

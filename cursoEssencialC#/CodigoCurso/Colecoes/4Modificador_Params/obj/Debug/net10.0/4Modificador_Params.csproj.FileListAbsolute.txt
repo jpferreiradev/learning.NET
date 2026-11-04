@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\bin\Debug\net10.0\4Modificador_Params.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\bin\Debug\net10.0\4Modificador_Params.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\bin\Debug\net10.0\4Modificador_Params.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\bin\Debug\net10.0\4Modificador_Params.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\bin\Debug\net10.0\4Modificador_Params.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\refint\4Modificador_Params.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modificador_Params.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\ref\4Modificador_Params.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\4Modificador_Params\obj\Debug\net10.0\4Modific.733175C3.Up2Date

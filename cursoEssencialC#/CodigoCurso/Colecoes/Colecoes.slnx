@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="10ArrayList_3/10ArrayList_3.csproj" Id="0ae15cae-4504-448f-aa7c-f2458f2085c3" />
+  <Project Path="11Arraylist_4/11Arraylist_4.csproj" Id="e9efddd6-6713-4a56-ac11-55c00806d8fa" />
+  <Project Path="1Arrays/1Arrays.csproj" />
+  <Project Path="2ClasseArray_Objetos/2ClasseArray_Objetos.csproj" Id="04c5adc8-4200-4626-b6de-fd74d2dacfbd" />
+  <Project Path="3ArrayExercicio/3ArrayExercicio.csproj" Id="698a637d-b058-48a9-8f55-0a254bf40ae8" />
+  <Project Path="4Modificador_Params/4Modificador_Params.csproj" Id="95f9ed3a-57c7-4aa8-bc05-c14243393b97" />
+  <Project Path="5ArraysBidimensionais/5ArraysBidimensionais.csproj" Id="d7617255-fc19-4f50-9200-4f440950f522" />
+  <Project Path="6ArraysBidimensionais/6ArraysBidimensionais.csproj" Id="45368f97-dc96-4f6e-8370-05792bb9dcec" />
+  <Project Path="7ArrayBidimensionalExercicio/7ArrayBidimensionalExercicio.csproj" Id="9191d199-6711-420d-89de-2a23a7b1a2bb" />
+  <Project Path="8Arraylist_1/8Arraylist_1.csproj" Id="afec1230-b04a-4813-84a8-cc2405a5008a" />
+  <Project Path="9Arraylist_2/9Arraylist_2.csproj" Id="abd6c1d1-ec7f-456b-925d-d5a922f5dec1" />
+</Solution>

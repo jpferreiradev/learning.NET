@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\bin\Debug\net10.0\2Switch.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\bin\Debug\net10.0\2Switch.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\bin\Debug\net10.0\2Switch.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\bin\Debug\net10.0\2Switch.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\bin\Debug\net10.0\2Switch.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\refint\2Switch.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\ref\2Switch.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\2Switch\obj\Debug\net10.0\2Switch.csproj.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\bin\Debug\net10.0\5SortedList.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\bin\Debug\net10.0\5SortedList.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\bin\Debug\net10.0\5SortedList.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\bin\Debug\net10.0\5SortedList.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\bin\Debug\net10.0\5SortedList.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\refint\5SortedList.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedList.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\ref\5SortedList.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\5SortedList\obj\Debug\net10.0\5SortedL.6E8D736D.Up2Date

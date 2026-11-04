@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\bin\Debug\net10.0\3Queue.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\bin\Debug\net10.0\3Queue.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\bin\Debug\net10.0\3Queue.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\bin\Debug\net10.0\3Queue.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\bin\Debug\net10.0\3Queue.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\refint\3Queue.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\ref\3Queue.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\ArrayList\Colecoes\3Queue\obj\Debug\net10.0\3Queue.csproj.Up2Date

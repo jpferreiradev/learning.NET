@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="2Dicitionary/2Dicitionary.csproj" />
+  <Project Path="3Queue/3Queue.csproj" Id="3b12702a-ecfa-4112-8935-96fc4ed3aa05" />
+  <Project Path="4Stack/4Stack.csproj" Id="b0a57f98-2aa1-42ce-8a75-a7cf0ef0c0f7" />
+  <Project Path="5SortedList/5SortedList.csproj" Id="37dc2999-3865-40fc-884f-8647a364b3e7" />
+  <Project Path="ArrayList/1ArrayList.csproj" />
+</Solution>

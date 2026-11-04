@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\bin\Debug\net10.0\3WhileFor.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\bin\Debug\net10.0\3WhileFor.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\bin\Debug\net10.0\3WhileFor.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\bin\Debug\net10.0\3WhileFor.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\bin\Debug\net10.0\3WhileFor.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\refint\3WhileFor.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\ref\3WhileFor.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\C#BasicoLinkdin\FluxoDePrograma\3WhileFor\obj\Debug\net10.0\3WhileFor.csproj.Up2Date
