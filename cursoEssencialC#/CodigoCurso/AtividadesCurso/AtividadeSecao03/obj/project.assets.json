@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jopas\\Programação\\Programação\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesCurso\\AtividadeSecao03\\AtividadeSecao03.csproj",
-      "projectName": "AtividadeSecao03",
-      "projectPath": "C:\\Users\\jopas\\Programação\\Programação\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesCurso\\AtividadeSecao03\\AtividadeSecao03.csproj",
+      "projectUniqueName": "C:\\Users\\jopas\\Programação\\Programação\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesCurso\\AtividadeSecao03\\AtividadesDoCurso.csproj",
+      "projectName": "AtividadesDoCurso",
+      "projectPath": "C:\\Users\\jopas\\Programação\\Programação\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesCurso\\AtividadeSecao03\\AtividadesDoCurso.csproj",
       "packagesPath": "C:\\Users\\jopas\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\jopas\\Programação\\Programação\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesCurso\\AtividadeSecao03\\obj\\",
       "projectStyle": "PackageReference",
@@ -52,7 +52,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.400"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
@@ -74,7 +74,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -1,6 +1,12 @@
 <Solution>
   <Project Path="10ArrayList_3/10ArrayList_3.csproj" Id="0ae15cae-4504-448f-aa7c-f2458f2085c3" />
   <Project Path="11Arraylist_4/11Arraylist_4.csproj" Id="e9efddd6-6713-4a56-ac11-55c00806d8fa" />
+  <Project Path="12ColecaoList1/12ColecaoList1.csproj" Id="070358ff-a2bf-4ed8-a68e-8c72a44d91ec" />
+  <Project Path="14ArrayListListExemplo/14ArrayListListExemplo.csproj" Id="a99659b8-e988-4ccf-b767-b94b7fa32dbf" />
+  <Project Path="15ListMetodoFind/15ListMetodoFind.csproj" Id="947a8029-2baa-43e4-b21b-2a14b1599afe" />
+  <Project Path="16ListIEnumerable/16ListIEnumerable.csproj" Id="5f244c3a-5dde-4392-b773-cb528d20490d" />
+  <Project Path="17Indexers/17Indexers.csproj" Id="0938452f-8b91-4fc7-a400-f0d544482f54" />
+  <Project Path="18ClassRandom/18ClassRandom.csproj" Id="3255fa21-5513-44e5-ba82-490934c8ce98" />
   <Project Path="1Arrays/1Arrays.csproj" />
   <Project Path="2ClasseArray_Objetos/2ClasseArray_Objetos.csproj" Id="04c5adc8-4200-4626-b6de-fd74d2dacfbd" />
   <Project Path="3ArrayExercicio/3ArrayExercicio.csproj" Id="698a637d-b058-48a9-8f55-0a254bf40ae8" />
@@ -10,4 +16,5 @@
   <Project Path="7ArrayBidimensionalExercicio/7ArrayBidimensionalExercicio.csproj" Id="9191d199-6711-420d-89de-2a23a7b1a2bb" />
   <Project Path="8Arraylist_1/8Arraylist_1.csproj" Id="afec1230-b04a-4813-84a8-cc2405a5008a" />
   <Project Path="9Arraylist_2/9Arraylist_2.csproj" Id="abd6c1d1-ec7f-456b-925d-d5a922f5dec1" />
+  <Project Path="ColecaoList2/13ColecaoList2.csproj" Id="e6378048-586f-408e-ae76-4118729b4120" />
 </Solution>

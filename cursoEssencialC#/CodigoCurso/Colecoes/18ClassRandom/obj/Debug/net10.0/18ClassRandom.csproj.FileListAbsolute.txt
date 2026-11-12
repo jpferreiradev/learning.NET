@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\bin\Debug\net10.0\18ClassRandom.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\bin\Debug\net10.0\18ClassRandom.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\bin\Debug\net10.0\18ClassRandom.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\bin\Debug\net10.0\18ClassRandom.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\bin\Debug\net10.0\18ClassRandom.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\bin\Debug\net10.0\18ClassRandom.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\refint\18ClassRandom.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassRandom.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\ref\18ClassRandom.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\18ClassRandom\obj\Debug\net10.0\18ClassR.E1E54827.Up2Date

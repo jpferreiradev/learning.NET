@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("3ArrayExercicio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+682bee49ece0b4db844cd42b8eb98a9568c125e8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b49a1a2e55ecd7875afc65d81421d6c852e454da")]
 [assembly: System.Reflection.AssemblyProductAttribute("3ArrayExercicio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("3ArrayExercicio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

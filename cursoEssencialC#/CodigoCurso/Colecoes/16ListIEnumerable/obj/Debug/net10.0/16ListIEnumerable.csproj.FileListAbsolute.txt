@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\bin\Debug\net10.0\16ListIEnumerable.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\bin\Debug\net10.0\16ListIEnumerable.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\bin\Debug\net10.0\16ListIEnumerable.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\bin\Debug\net10.0\16ListIEnumerable.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\bin\Debug\net10.0\16ListIEnumerable.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\bin\Debug\net10.0\16ListIEnumerable.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\refint\16ListIEnumerable.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIEnumerable.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\ref\16ListIEnumerable.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\16ListIEnumerable\obj\Debug\net10.0\16ListIE.21BB3913.Up2Date

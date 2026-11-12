@@ -1,0 +1,16 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\bin\Debug\net10.0\12ColecaoList1.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\bin\Debug\net10.0\12ColecaoList1.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\bin\Debug\net10.0\12ColecaoList1.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\bin\Debug\net10.0\12ColecaoList1.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\bin\Debug\net10.0\12ColecaoList1.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\refint\12ColecaoList1.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12ColecaoList1.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\ref\12ColecaoList1.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\Colecoes\12ColecaoList1\obj\Debug\net10.0\12Coleca.FCBFE006.Up2Date

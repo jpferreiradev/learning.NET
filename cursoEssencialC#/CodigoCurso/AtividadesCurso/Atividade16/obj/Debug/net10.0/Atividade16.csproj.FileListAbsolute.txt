@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\bin\Debug\net10.0\Atividade16.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\bin\Debug\net10.0\Atividade16.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\bin\Debug\net10.0\Atividade16.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\bin\Debug\net10.0\Atividade16.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\bin\Debug\net10.0\Atividade16.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\bin\Debug\net10.0\Atividade16.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\refint\Atividade16.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividade16.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\ref\Atividade16.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\AtividadesCurso\Atividade16\obj\Debug\net10.0\Atividad.768568E7.Up2Date
