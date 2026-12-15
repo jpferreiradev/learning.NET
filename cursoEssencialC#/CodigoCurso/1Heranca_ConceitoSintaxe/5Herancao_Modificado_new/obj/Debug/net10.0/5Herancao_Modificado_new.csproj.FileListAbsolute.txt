@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\bin\Debug\net10.0\5Herancao_Modificado_new.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\bin\Debug\net10.0\5Herancao_Modificado_new.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\bin\Debug\net10.0\5Herancao_Modificado_new.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\bin\Debug\net10.0\5Herancao_Modificado_new.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\bin\Debug\net10.0\5Herancao_Modificado_new.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\bin\Debug\net10.0\5Herancao_Modificado_new.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\refint\5Herancao_Modificado_new.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Herancao_Modificado_new.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\ref\5Herancao_Modificado_new.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\5Herancao_Modificado_new\obj\Debug\net10.0\5Heranca.A58B069A.Up2Date

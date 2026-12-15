@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\bin\Debug\net10.0\1Heranca_ConceitoSintaxe.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\bin\Debug\net10.0\1Heranca_ConceitoSintaxe.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\bin\Debug\net10.0\1Heranca_ConceitoSintaxe.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\bin\Debug\net10.0\1Heranca_ConceitoSintaxe.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\bin\Debug\net10.0\1Heranca_ConceitoSintaxe.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\bin\Debug\net10.0\1Heranca_ConceitoSintaxe.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\refint\1Heranca_ConceitoSintaxe.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca_ConceitoSintaxe.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\ref\1Heranca_ConceitoSintaxe.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\1Heranca_ConceitoSintaxe\obj\Debug\net10.0\1Heranca.F957B819.Up2Date

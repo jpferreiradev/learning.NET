@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\bin\Debug\net10.0\2Heranca_ModiFAcesso.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\bin\Debug\net10.0\2Heranca_ModiFAcesso.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\bin\Debug\net10.0\2Heranca_ModiFAcesso.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\bin\Debug\net10.0\2Heranca_ModiFAcesso.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\bin\Debug\net10.0\2Heranca_ModiFAcesso.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\bin\Debug\net10.0\2Heranca_ModiFAcesso.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\refint\2Heranca_ModiFAcesso.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca_ModiFAcesso.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\ref\2Heranca_ModiFAcesso.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\2Heranca_ModiFAcesso\obj\Debug\net10.0\2Heranca.168C9BB4.Up2Date

@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="1Heranca_ConceitoSintaxe/1Heranca_ConceitoSintaxe.csproj" />
+  <Project Path="2Heranca_ModiFAcesso/2Heranca_ModiFAcesso.csproj" />
+  <Project Path="3HerancaConstrutores/3HerancaConstrutores.csproj" />
+  <Project Path="4Heranca_Object/4Heranca_Object.csproj" Id="56cf008e-130a-4940-8781-eaecf291a2d2" />
+  <Project Path="5Herancao_Modificado_new/5Herancao_Modificado_new.csproj" Id="5f86d134-6981-492e-a1bf-6177b3300af6" />
+  <Project Path="6Heranca_VirtualOverride/6Heranca_VirtualOverride.csproj" Id="dbb2bb1d-5a19-4ec7-9b1b-4332a168b105" />
+  <Project Path="7Heranca_Sealed/7Heranca_Sealed.csproj" Id="9659be99-2769-48eb-b9ab-f1421a2e9a5f" />
+  <Project Path="8Heranca_Exercicio/8Heranca_Exercicio.csproj" Id="5184c5bb-ec0c-45af-a1be-974edf314940" />
+</Solution>

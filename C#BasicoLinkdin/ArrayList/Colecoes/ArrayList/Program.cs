@@ -5,6 +5,7 @@ Console.WriteLine("### Arraylist ### \n");
 // Agrupamentos de elementos
 
 int[] numeros = new int[] { 1, 2, 3, 4, 5, };
+
 //int[] numeros = new int[5] { 1, 2, 3, 4, 5, };
 
 //numeros[0] = 1;  retornar um elemento desse array, isso aqui se chama INDICE;

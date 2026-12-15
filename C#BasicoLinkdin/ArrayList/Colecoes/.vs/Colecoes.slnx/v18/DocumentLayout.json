@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\ArrayList\\Colecoes\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BF60545A-C5A4-0C94-B729-38130EFD6ED7}|2Dicitionary\\2Dicitionary.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\c#basicolinkdin\\arraylist\\colecoes\\2dicitionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BF60545A-C5A4-0C94-B729-38130EFD6ED7}|2Dicitionary\\2Dicitionary.csproj|solutionrelative:2dicitionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{354608E6-A19F-1CD3-32F0-D2A69B85165A}|ArrayList\\1ArrayList.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\c#basicolinkdin\\arraylist\\colecoes\\arraylist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{354608E6-A19F-1CD3-32F0-D2A69B85165A}|ArrayList\\1ArrayList.csproj|solutionrelative:arraylist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF60545A-C5A4-0C94-B729-38130EFD6ED7}|2Dicitionary\\2Dicitionary.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\c#basicolinkdin\\arraylist\\colecoes\\2dicitionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF60545A-C5A4-0C94-B729-38130EFD6ED7}|2Dicitionary\\2Dicitionary.csproj|solutionrelative:2dicitionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 336,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,7 +26,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\ArrayList\\Colecoes\\2Dicitionary\\Program.cs",
               "RelativeDocumentMoniker": "2Dicitionary\\Program.cs",
@@ -35,20 +35,21 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-04T13:20:04.377Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\ArrayList\\Colecoes\\ArrayList\\Program.cs",
               "RelativeDocumentMoniker": "ArrayList\\Program.cs",
               "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\C#BasicoLinkdin\\ArrayList\\Colecoes\\ArrayList\\Program.cs",
               "RelativeToolTip": "ArrayList\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBoAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T14:23:21.552Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

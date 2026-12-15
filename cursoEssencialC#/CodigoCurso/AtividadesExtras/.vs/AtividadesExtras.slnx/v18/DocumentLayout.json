@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\cursoessencialc#\\codigocurso\\atividadesextras\\entradaprocessamentoesaida\\estruturacondicionais\\atividade12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|solutionrelative:entradaprocessamentoesaida\\estruturacondicionais\\atividade12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\cursoessencialc#\\codigocurso\\atividadesextras\\entradaprocessamentoesaida\\estruturasderepeticao\\atividade35.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|solutionrelative:entradaprocessamentoesaida\\estruturasderepeticao\\atividade35.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\cursoessencialc#\\codigocurso\\atividadesextras\\entradaprocessamentoesaida\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|solutionrelative:entradaprocessamentoesaida\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\cursoessencialc#\\codigocurso\\atividadesextras\\entradaprocessamentoesaida\\estruturasderepeticao\\atividade36.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|solutionrelative:entradaprocessamentoesaida\\estruturasderepeticao\\atividade36.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\cursoessencialc#\\codigocurso\\atividadesextras\\entradaprocessamentoesaida\\estruturasderepeticao\\atividade31.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A1E5824-10D1-E2F7-2407-12F1216A2866}|EntradaProcessamentoESaida\\EntradaProcessamentoESaida.csproj|solutionrelative:entradaprocessamentoesaida\\estruturasderepeticao\\atividade31.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,15 +35,28 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Atividade12.cs",
-              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturaCondicionais\\Atividade12.cs",
-              "RelativeDocumentMoniker": "EntradaProcessamentoESaida\\EstruturaCondicionais\\Atividade12.cs",
-              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturaCondicionais\\Atividade12.cs",
-              "RelativeToolTip": "EntradaProcessamentoESaida\\EstruturaCondicionais\\Atividade12.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Title": "Atividade35.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade35.cs",
+              "RelativeDocumentMoniker": "EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade35.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade35.cs",
+              "RelativeToolTip": "EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade35.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T19:38:27.22Z",
+              "WhenOpened": "2026-12-10T13:28:55.303Z",
               "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Atividade36.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade36.cs",
+              "RelativeDocumentMoniker": "EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade36.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade36.cs",
+              "RelativeToolTip": "EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade36.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:51:28.105Z",
               "OwnerCaption": "%2"
             },
             {
@@ -46,10 +67,22 @@
               "RelativeDocumentMoniker": "EntradaProcessamentoESaida\\Program.cs",
               "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\Program.cs",
               "RelativeToolTip": "EntradaProcessamentoESaida\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-07T18:52:06.995Z",
-              "EditorCaption": "",
+              "WhenOpened": "2026-12-05T13:33:09.306Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Atividade31.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade31.cs",
+              "RelativeDocumentMoniker": "EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade31.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\cursoEssencialC#\\CodigoCurso\\AtividadesExtras\\EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade31.cs",
+              "RelativeToolTip": "EntradaProcessamentoESaida\\EstruturasDeRepeticao\\Atividade31.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:33:04.379Z",
               "OwnerCaption": "%2"
             }
           ]

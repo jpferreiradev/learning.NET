@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\bin\Debug\net10.0\9Strings.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\bin\Debug\net10.0\9Strings.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\bin\Debug\net10.0\9Strings.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\bin\Debug\net10.0\9Strings.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\bin\Debug\net10.0\9Strings.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\bin\Debug\net10.0\9Strings.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\refint\9Strings.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\ref\9Strings.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\9Strings\obj\Debug\net10.0\9Strings.csproj.Up2Date

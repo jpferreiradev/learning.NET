@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\bin\Debug\net10.0\3ValueTypesReferenceTypes.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\bin\Debug\net10.0\3ValueTypesReferenceTypes.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\bin\Debug\net10.0\3ValueTypesReferenceTypes.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\bin\Debug\net10.0\3ValueTypesReferenceTypes.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\bin\Debug\net10.0\3ValueTypesReferenceTypes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\bin\Debug\net10.0\3ValueTypesReferenceTypes.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\refint\3ValueTypesReferenceTypes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTypesReferenceTypes.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\ref\3ValueTypesReferenceTypes.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\3ValueTypesReferenceTypes\obj\Debug\net10.0\3ValueTy.A2DAA28C.Up2Date

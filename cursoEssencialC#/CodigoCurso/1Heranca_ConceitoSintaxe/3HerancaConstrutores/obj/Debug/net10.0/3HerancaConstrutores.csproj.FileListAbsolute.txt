@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\bin\Debug\net10.0\3HerancaConstrutores.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\bin\Debug\net10.0\3HerancaConstrutores.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\bin\Debug\net10.0\3HerancaConstrutores.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\bin\Debug\net10.0\3HerancaConstrutores.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\bin\Debug\net10.0\3HerancaConstrutores.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\bin\Debug\net10.0\3HerancaConstrutores.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\refint\3HerancaConstrutores.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3HerancaConstrutores.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\ref\3HerancaConstrutores.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\3HerancaConstrutores\obj\Debug\net10.0\3Heranca.B21A4944.Up2Date

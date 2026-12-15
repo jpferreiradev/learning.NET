@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="3ValueTypesReferenceTypes/3ValueTypesReferenceTypes.csproj" Id="f9fa0675-d2ff-411e-9726-5874075045d1" />
+  <Project Path="4Structs/4Structs.csproj" Id="6593caec-910a-41a7-b018-cfbb510297b5" />
+  <Project Path="5Enums/5Enums.csproj" Id="9c059f6a-d3df-4176-8a92-82fbcc6b9ead" />
+  <Project Path="6ProjetoCalculadora/6ProjetoCalculadora.csproj" Id="a8d914bb-85e5-415e-9c64-db3d7081b286" />
+  <Project Path="7Cronotrometro/7Cronotrometro.csproj" Id="0fbb75d0-16ae-49cc-95e9-79d93b6c407c" />
+  <Project Path="8EditorDeTexto/8EditorDeTexto.csproj" Id="24cc4fbe-ae40-41d9-8c6c-ffa1c4ebf434" />
+  <Project Path="9Strings/9Strings.csproj" Id="e25ab7b6-4929-49ea-840c-17f6006a929a" />
+  <Project Path="FundamentosCShap/1FundamentosCShap.csproj" />
+  <Project Path="MetodosEFuncoes/2MetodosEFuncoes.csproj" Id="50db8690-15e8-40a0-be53-f5aa3dd08dd5" />
+</Solution>

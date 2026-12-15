@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\bin\Debug\net10.0\5Enums.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\bin\Debug\net10.0\5Enums.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\bin\Debug\net10.0\5Enums.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\bin\Debug\net10.0\5Enums.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\bin\Debug\net10.0\5Enums.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\bin\Debug\net10.0\5Enums.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\refint\5Enums.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\ref\5Enums.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\5Enums\obj\Debug\net10.0\5Enums.csproj.Up2Date

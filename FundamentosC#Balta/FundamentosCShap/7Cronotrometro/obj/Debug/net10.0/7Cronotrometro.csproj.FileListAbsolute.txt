@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\bin\Debug\net10.0\7Cronotrometro.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\bin\Debug\net10.0\7Cronotrometro.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\bin\Debug\net10.0\7Cronotrometro.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\bin\Debug\net10.0\7Cronotrometro.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\bin\Debug\net10.0\7Cronotrometro.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\bin\Debug\net10.0\7Cronotrometro.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\refint\7Cronotrometro.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotrometro.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\ref\7Cronotrometro.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\7Cronotrometro\obj\Debug\net10.0\7Cronotr.1D185A4F.Up2Date

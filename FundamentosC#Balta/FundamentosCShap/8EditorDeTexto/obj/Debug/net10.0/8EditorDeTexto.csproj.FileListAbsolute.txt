@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\bin\Debug\net10.0\8EditorDeTexto.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\bin\Debug\net10.0\8EditorDeTexto.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\bin\Debug\net10.0\8EditorDeTexto.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\bin\Debug\net10.0\8EditorDeTexto.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\bin\Debug\net10.0\8EditorDeTexto.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\bin\Debug\net10.0\8EditorDeTexto.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\refint\8EditorDeTexto.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorDeTexto.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\ref\8EditorDeTexto.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\FundamentosC#Balta\FundamentosCShap\8EditorDeTexto\obj\Debug\net10.0\8EditorD.6F635359.Up2Date

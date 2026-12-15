@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FundamentosCShap/1.0.0": {
+        "runtime": {
+          "FundamentosCShap.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FundamentosCShap/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

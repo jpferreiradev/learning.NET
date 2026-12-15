@@ -1,0 +1,5 @@
+﻿
+
+StringBuild.Executar();
+
+Console.ReadKey();

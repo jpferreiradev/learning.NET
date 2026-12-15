@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("5SortedList")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+682bee49ece0b4db844cd42b8eb98a9568c125e8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7125837ddad785361f6ec1ec7fc30b3254f0395f")]
 [assembly: System.Reflection.AssemblyProductAttribute("5SortedList")]
 [assembly: System.Reflection.AssemblyTitleAttribute("5SortedList")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

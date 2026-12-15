@@ -1,0 +1,17 @@
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\bin\Debug\net10.0\8Heranca_Exercicio.exe
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\bin\Debug\net10.0\8Heranca_Exercicio.deps.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\bin\Debug\net10.0\8Heranca_Exercicio.runtimeconfig.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\bin\Debug\net10.0\8Heranca_Exercicio.runtimeconfig.dev.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\bin\Debug\net10.0\8Heranca_Exercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\bin\Debug\net10.0\8Heranca_Exercicio.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.AssemblyInfoInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.AssemblyInfo.cs
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.csproj.CoreCompileInputs.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.sourcelink.json
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\refint\8Heranca_Exercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.pdb
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca_Exercicio.genruntimeconfig.cache
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\ref\8Heranca_Exercicio.dll
+C:\Users\jopas\Programação\Programação\Back-end\C#\lerning.net\cursoEssencialC#\CodigoCurso\1Heranca_ConceitoSintaxe\8Heranca_Exercicio\obj\Debug\net10.0\8Heranca.7DFB7BBA.Up2Date
