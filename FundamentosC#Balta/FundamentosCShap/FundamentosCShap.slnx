@@ -1,4 +1,9 @@
 <Solution>
+  <Project Path="10ProjetoEditorHTML/10ProjetoEditorHTML.csproj" Id="01b44a15-6aa8-4107-b44a-d7629e7ec8b1" />
+  <Project Path="11Datas/11Datas.csproj" Id="8a40f33a-0cbe-4072-9fb8-a39a9f4f1759" />
+  <Project Path="12Moedas/12Moedas.csproj" Id="dc113d69-6c50-40cb-b0bb-24cd6736ce50" />
+  <Project Path="13Arrays/13Arrays.csproj" Id="ad013d50-e576-40e7-95a9-7e6a0c840d8b" />
+  <Project Path="14Exeptions/14Exceptions.csproj" Id="52a62451-b5bb-4a5b-8ec3-7fd9609aceb7" />
   <Project Path="3ValueTypesReferenceTypes/3ValueTypesReferenceTypes.csproj" Id="f9fa0675-d2ff-411e-9726-5874075045d1" />
   <Project Path="4Structs/4Structs.csproj" Id="6593caec-910a-41a7-b018-cfbb510297b5" />
   <Project Path="5Enums/5Enums.csproj" Id="9c059f6a-d3df-4176-8a92-82fbcc6b9ead" />

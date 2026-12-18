@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E25AB7B6-4929-49EA-840C-17F6006A929A}|9Strings\\9Strings.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\fundamentosc#balta\\fundamentoscshap\\9strings\\stringbuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E25AB7B6-4929-49EA-840C-17F6006A929A}|9Strings\\9Strings.csproj|solutionrelative:9strings\\stringbuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{52A62451-B5BB-4A5B-8EC3-7FD9609ACEB7}|14Exeptions\\14Exeptions.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\fundamentosc#balta\\fundamentoscshap\\14exeptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52A62451-B5BB-4A5B-8EC3-7FD9609ACEB7}|14Exeptions\\14Exeptions.csproj|solutionrelative:14exeptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E25AB7B6-4929-49EA-840C-17F6006A929A}|9Strings\\9Strings.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\fundamentosc#balta\\fundamentoscshap\\9strings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E25AB7B6-4929-49EA-840C-17F6006A929A}|9Strings\\9Strings.csproj|solutionrelative:9strings\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AD013D50-E576-40E7-95A9-7E6A0C840D8B}|13Arrays\\13Arrays.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\fundamentosc#balta\\fundamentoscshap\\13arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD013D50-E576-40E7-95A9-7E6A0C840D8B}|13Arrays\\13Arrays.csproj|solutionrelative:13arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC113D69-6C50-40CB-B0BB-24CD6736CE50}|12Moedas\\12Moedas.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\fundamentosc#balta\\fundamentoscshap\\12moedas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC113D69-6C50-40CB-B0BB-24CD6736CE50}|12Moedas\\12Moedas.csproj|solutionrelative:12moedas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A40F33A-0CBE-4072-9FB8-A39A9F4F1759}|11Datas\\11Datas.csproj|c:\\users\\jopas\\programa\u00E7\u00E3o\\programa\u00E7\u00E3o\\back-end\\c#\\lerning.net\\fundamentosc#balta\\fundamentoscshap\\11datas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A40F33A-0CBE-4072-9FB8-A39A9F4F1759}|11Datas\\11Datas.csproj|solutionrelative:11datas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,14 +35,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "StringBuild.cs",
-              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\9Strings\\StringBuild.cs",
-              "RelativeDocumentMoniker": "9Strings\\StringBuild.cs",
-              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\9Strings\\StringBuild.cs",
-              "RelativeToolTip": "9Strings\\StringBuild.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\14Exeptions\\Program.cs",
+              "RelativeDocumentMoniker": "14Exeptions\\Program.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\14Exeptions\\Program.cs",
+              "RelativeToolTip": "14Exeptions\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T17:35:14.107Z",
+              "WhenOpened": "2026-12-18T13:37:16.708Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -42,13 +50,41 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\9Strings\\Program.cs",
-              "RelativeDocumentMoniker": "9Strings\\Program.cs",
-              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\9Strings\\Program.cs",
-              "RelativeToolTip": "9Strings\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\13Arrays\\Program.cs",
+              "RelativeDocumentMoniker": "13Arrays\\Program.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\13Arrays\\Program.cs",
+              "RelativeToolTip": "13Arrays\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCcAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T18:09:27.671Z",
+              "WhenOpened": "2026-12-18T12:36:00.627Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\12Moedas\\Program.cs",
+              "RelativeDocumentMoniker": "12Moedas\\Program.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\12Moedas\\Program.cs",
+              "RelativeToolTip": "12Moedas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T20:13:37.518Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\11Datas\\Program.cs",
+              "RelativeDocumentMoniker": "11Datas\\Program.cs",
+              "ToolTip": "C:\\Users\\jopas\\Programa\u00E7\u00E3o\\Programa\u00E7\u00E3o\\Back-end\\C#\\lerning.net\\FundamentosC#Balta\\FundamentosCShap\\11Datas\\Program.cs",
+              "RelativeToolTip": "11Datas\\Program.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAqwJsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T14:44:41.252Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
